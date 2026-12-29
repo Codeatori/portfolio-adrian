@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Portfolio de Adrian Toro, editor de video. Proyectos de posproducción, retoque de imagen y edición asistida por inteligencia artificial.">
+  <meta name="description" content="Portfolio de Adrian Toro. Edición de video, posproducción, retoque de imagen y diseño de flyers publicitarios para campañas industriales y agrícolas.">
   <title>Adrian Toro — Edición de video y posproducción</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -23,7 +23,8 @@
     <div class="wrap bar">
       <nav aria-label="Principal">
         <a href="#inicio" aria-current="location">Inicio</a>
-        <a href="#proyectos">Proyectos</a>
+        <a href="#proyectos">Videos</a>
+        <a href="#flyers">Flyers</a>
         <a href="#contacto">Contacto <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </nav>
     </div>
@@ -52,7 +53,7 @@
     </div>
     <section class="wrap work" id="proyectos" aria-labelledby="work-title">
       <div class="heading">
-        <h2 id="work-title">Proyectos destacados<span>.</span></h2>
+        <h2 id="work-title">Videos destacados<span>.</span></h2>
         <div class="view" role="group" aria-label="Mostrar proyectos como">
           <button aria-label="Cuadrícula" aria-pressed="true" data-view="grid" title="Cuadrícula"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></button>
           <button aria-label="Lista" aria-pressed="false" data-view="list" title="Lista"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.8M3 12h.8M3 19h.8"/></svg></button>
@@ -98,6 +99,29 @@
         </article>
       </div>
     </section>
+    <section class="wrap work flyers" id="flyers" aria-labelledby="flyers-title">
+      <div class="heading">
+        <h2 id="flyers-title">Flyers publicitarios<span>.</span></h2>
+      </div>
+      <div class="gallery">
+        <a class="flyer" href="assets/flyers/operaciones.jpg">
+          <img src="assets/flyers/operaciones.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Transpaleta y montacargas con opciones de alquiler o venta y garantía de seis meses.">
+          <span>Equipos de almacén <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+        <a class="flyer" href="assets/flyers/campana-agricola.webp">
+          <img src="assets/flyers/campana-agricola.webp" width="841" height="1050" loading="lazy" decoding="async" alt="AMED Forklifts presenta dos equipos industriales junto a un campo de cultivo al atardecer.">
+          <span>Campaña agrícola <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+        <a class="flyer" href="assets/flyers/apiladores.jpg">
+          <img src="assets/flyers/apiladores.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Apilador BT RRE160R de GHP Sales Perú con sus características técnicas y condiciones de alquiler.">
+          <span>Apiladores todoterreno <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+        <a class="flyer" href="assets/flyers/cosecha.webp">
+          <img src="assets/flyers/cosecha.webp" width="841" height="1050" loading="lazy" decoding="async" alt="Dos montacargas de AMED Forklifts transportan cajas de hortalizas entre cultivos.">
+          <span>Tiempo de cosecha <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+      </div>
+    </section>
     <section class="contact" id="contacto" aria-labelledby="contact-title">
       <div class="wrap contact-inner">
         <div>
@@ -123,6 +147,19 @@
     <div class="player-top"><strong id="player-title"></strong><button aria-label="Cerrar video" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
     <video playsinline preload="metadata" controls></video>
     <a id="fallback" hidden>Abrir el archivo de video</a>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="flyer-title">
+    <div class="player-top">
+      <strong id="flyer-title" aria-live="polite"></strong>
+      <button type="button" aria-label="Cerrar galería" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div class="artwork"><img alt=""></div>
+    <div class="viewer-controls">
+      <button type="button" aria-label="Flyer anterior"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <span class="position"></span>
+      <button type="button" aria-label="Flyer siguiente"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      <a target="_blank" rel="noopener">Tamaño completo <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
   </dialog>
 </body>
 </html>
