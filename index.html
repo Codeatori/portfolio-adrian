@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Portfolio de Adrian Toro, editor de video. Proyectos de posproducción, retoque de imagen y edición asistida por inteligencia artificial.">
+  <title>Adrian Toro — Edición de video y posproducción</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.8 4.8c0-1.5 1.6-2.3 2.9-1.6l12 7.2a1.87 1.87 0 0 1 0 3.2l-12 7.2a1.9 1.9 0 0 1-2.9-1.6z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 8 6a2 2 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v7a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M7 3H4C1 3 3 11 8 16s13 7 13 4v-3l-5-3-2 2a17 17 0 0 1-6-6l2-2Z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+  </svg>
+  <a class="skip" href="#proyectos">Saltar a proyectos</a>
+  <header>
+    <div class="wrap bar">
+      <nav aria-label="Principal">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="inicio" class="hero" aria-labelledby="nombre">
+      <div class="wrap intro">
+        <div class="portrait">
+          <img src="assets/perfil.jpg" width="150" height="112" fetchpriority="high" alt="Retrato de Adrian Toro">
+        </div>
+        <div class="bio">
+          <h1 id="nombre">Adrian Toro</h1>
+          <h2>Cada corte cuenta.</h2>
+          <p>Soy editor de video. Combino montaje, color y sonido para darle ritmo a cada historia. También retoco imágenes y uso herramientas de IA en la posproducción.</p>
+          <div class="actions">
+            <a class="button primary" href="#proyectos"><svg aria-hidden="true"><use href="#play"/></svg>Ver proyectos</a>
+            <a class="button secondary" href="#contacto"><svg aria-hidden="true"><use href="#mail"/></svg>Contactar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="timeline wrap" aria-hidden="true">
+      <span id="clock">00:00:00:00</span>
+      <div class="ruler"><i></i></div>
+      <span>30 FPS</span>
+    </div>
+    <section class="wrap work" id="proyectos" aria-labelledby="work-title">
+      <div class="heading">
+        <h2 id="work-title">Proyectos destacados<span>.</span></h2>
+        <div class="view" role="group" aria-label="Mostrar proyectos como">
+          <button aria-label="Cuadrícula" aria-pressed="true" data-view="grid" title="Cuadrícula"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></button>
+          <button aria-label="Lista" aria-pressed="false" data-view="list" title="Lista"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.8M3 12h.8M3 19h.8"/></svg></button>
+        </div>
+      </div>
+      <!-- Edita el título en h3, la descripción en p y las herramientas en la lista de cada proyecto. -->
+      <div class="projects">
+        <article>
+          <a class="preview" href="assets/baoli-edward.mp4" aria-label="Reproducir entrevista Baoli con Edward">
+            <img src="assets/edward.webp" alt="Entrevista junto a un montacargas turquesa" width="864" height="548">
+            <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+            <time datetime="PT1M21S">01:21</time>
+          </a>
+          <div class="detail">
+            <h3>Baoli con Edward</h3>
+            <p>Entrevista en planta. Alterné la conversación con planos del equipo y destaqué las ideas clave con gráficos animados.</p>
+            <ul aria-label="Herramientas y técnicas"><li>CapCut</li><li>Subtítulos</li><li>Gráficos animados</li></ul>
+          </div>
+        </article>
+        <article>
+          <a class="preview" href="assets/baoli-tutorial.mp4" aria-label="Reproducir tutorial de Baoli">
+            <img src="assets/tutorial.webp" alt="Instructor en la cabina del montacargas Baoli" width="864" height="548">
+            <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+            <time datetime="PT4M55S">04:55</time>
+          </a>
+          <div class="detail">
+            <h3>Baoli paso a paso</h3>
+            <p>Para explicar los controles del montacargas, sincronicé la voz del instructor con primeros planos y diagramas en pantalla.</p>
+            <ul aria-label="Herramientas y técnicas"><li>CapCut</li><li>Montaje</li><li>Diagramas animados</li></ul>
+          </div>
+        </article>
+        <article>
+          <a class="preview" href="assets/feliz-navidad.mp4" aria-label="Reproducir una entrega de Navidad">
+            <img src="assets/navidad.webp" alt="Presentador vestido de Santa junto a un montacargas" width="864" height="548">
+            <span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>
+            <time datetime="PT39S">00:39</time>
+          </a>
+          <div class="detail">
+            <h3>Una entrega de Navidad</h3>
+            <p>Convertí una entrega real en un saludo navideño con una transformación en Santa, cortes rápidos y textos en movimiento.</p>
+            <ul aria-label="Herramientas y técnicas"><li>CapCut</li><li>IA generativa</li><li>Animación de texto</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <h2 id="contact-title">¿Hablamos<span>?</span></h2>
+          <p>Adrian Toro · Editor de video</p>
+        </div>
+        <div class="links">
+          <div>
+            <a href="mailto:adrianatori864@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>adrianatori864@gmail.com</a>
+            <button id="copy-mail" aria-label="Copiar correo" title="Copiar correo"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+          </div>
+          <div>
+            <a href="tel:+584142279306"><svg aria-hidden="true"><use href="#phone"/></svg>+58 4142279306</a>
+            <a class="whatsapp" target="_blank" rel="noopener noreferrer" href="https://wa.me/584142279306">WhatsApp <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+          <span role="status" id="status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><small>© Adrian Toro</small><a href="#inicio">Volver arriba <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></footer>
+  <dialog aria-labelledby="player-title">
+    <div class="player-top"><strong id="player-title"></strong><button aria-label="Cerrar video" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <video playsinline preload="metadata" controls></video>
+    <a id="fallback" hidden>Abrir el archivo de video</a>
+  </dialog>
+</body>
+</html>
+
